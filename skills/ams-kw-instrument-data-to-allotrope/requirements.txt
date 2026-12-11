@@ -13,7 +13,7 @@
 allotropy==0.1.152
 
 # Data manipulation and file reading
-pandas==3.1.1
+pandas==3.1.2
 
 # Excel file support (required by pandas for .xlsx files)
 openpyxl==3.1.5
